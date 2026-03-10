@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    padding: 0%;
+    margin:0;
+     font-family: "Inter", sans-serif;
+
+    
+}
+
+
+h2{
+    display: flex;
+    justify-content: center;
+    font-size: 50px;
+}
+
+.btn{
+width: 145px;
+height: 40px;
+border-radius: 30px;
+background-color: palevioletred;
+color: #ffffff;
+font-weight: bold;
+border: none;
+font-size: 19px;
+margin: 25px;
+
+}
+
+.caixa-estatura{
+    margin: auto;
+    width: 170px;
+}
